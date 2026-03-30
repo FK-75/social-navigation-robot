@@ -1,0 +1,48 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+venv/
+env/
+.pytest_cache/
+.tox/
+
+# Compiled extensions
+*.o
+*.so
+*.class
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.swp
+
+# BreezySLAM (installed separately, not committed)
+breezyslam/
+BreezySLAM/
+
+# Generated simulation outputs
+slam_frames/
+map_snapshots/
+controllers/social_robot/slam_frames/
+controllers/social_robot/map_snapshots/
+slam_map_*.png
+map_*.png
+experiment_data_*.csv
+*.mp4
+
+# Webots auto-generated files
+worlds/.*.wbproj
+worlds/.*.jpg
+*.wbt~

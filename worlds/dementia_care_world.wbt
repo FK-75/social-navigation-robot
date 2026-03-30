@@ -1,0 +1,401 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Wall.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/bedroom/protos/Bed.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/cabinet/protos/Cabinet.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/fridge/protos/Fridge.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/components/protos/Worktop.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/components/protos/Sink.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/components/protos/HotPlate.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/adept/pioneer3/protos/Pioneer3dx.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/tables/protos/Table.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/living_room_furniture/protos/Sofa.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/television/protos/Television.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/chairs/protos/Chair.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/utensils/protos/Plate.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/bathroom/protos/Toilet.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/bathroom/protos/BathroomSink.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/bathroom/protos/Bathtube.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/living_room_furniture/protos/Armchair.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/plants/protos/BunchOfSunFlowers.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Window.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/mirror/protos/Mirror.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/bathroom/protos/WashingMachine.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/kitchen/utensils/protos/Fork.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Parquetry.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/fruits/protos/FruitBowl.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/humans/pedestrian/protos/Pedestrian.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.5608834648219583 -0.43311196949962727 -0.7055662695774715 4.139326537291597
+  position 7.941602727116979 -4.543867845593258 34.06346616259693
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  translation 0 0 0.01
+  floorSize 20 20
+  floorAppearance Parquetry {
+    type "dark strip"
+  }
+}
+Pedestrian {
+  translation 0.76 -1.5 1.27
+}
+WashingMachine {
+  translation -2.49 2.48 0.53
+  rotation 0 0 1 1.5708
+  name "whashing machine(1)"
+}
+Table {
+  translation -7.06 -3.22005 0.01
+  rotation 0.0040869685626383784 9.589706627359362e-09 -0.9999916483091087 -5.307179586466759e-06
+  name "table(3)"
+  size 1 1 0.4
+}
+Table {
+  translation -7.06 -6.21005 0
+  rotation 0 0 1 4.692820414042842e-06
+  name "table(4)"
+  size 1 1 0.4
+}
+Wall {
+  translation -2 -4.45 0
+  name "corridorLeft(2)"
+  size 0.2 7.2 2.4
+}
+Wall {
+  translation -2 2.15 0
+  name "corridorLeft(1)"
+  size 0.2 4 2.4
+}
+Wall {
+  translation 2 7.13 0
+  name "corridorRight(2)"
+  size 0.2 1.75 2.4
+}
+Fork {
+  translation 7.2898485960194686 4.600000026596646 0.5311398488604075
+  rotation -3.256523282771406e-07 -0.9999999955359092 -9.448849255819202e-05 0.00689291834307052
+}
+WashingMachine {
+  translation -3.28 2.45 0.53
+  rotation 0 0 1 1.5708
+}
+WashingMachine {
+  translation -7.49 7.6 0.53
+  rotation 0 0 1 -1.5707953071795862
+  name "whashing machine(2)"
+}
+Worktop {
+  translation -6.63 7.62 0.66
+  name "worktop(15)"
+  size 1 0.44 0.06
+}
+Worktop {
+  translation -4.42 7.62 0.66
+  name "worktop(2)"
+  size 2 0.44 0.06
+}
+Mirror {
+  translation -7.11 7.66 1.83004
+  rotation 0.5773499358549823 0.5773519358547601 -0.5773489358550934 2.0944
+  width 1.3
+  height 3.7
+}
+Armchair {
+  translation 3.03444 -5.89398 0
+  rotation 0 0 1 0.785398
+  name "armchair(1)"
+}
+Window {
+  translation 4.45 -7.99 0
+  rotation 0 0 1 -1.5707953071795862
+  name "window(4)"
+}
+Window {
+  translation 5.79 8.02 0.59
+  rotation 0 0 1 1.5708
+  name "window(3)"
+}
+Window {
+  translation -5.7 -7.97 0
+  rotation 0 0 1 1.5708
+  name "window(2)"
+}
+Window {
+  translation -7.95 -1.12 0
+  name "window(1)"
+}
+Window {
+  translation 4.99606e-07 -8.04 0
+  rotation 0 0 1 -1.5707953071795862
+}
+BunchOfSunFlowers {
+  translation 6.39 1.38 0.21
+}
+Table {
+  translation 4.38 -3.49 0
+  rotation 0 0 1 4.692820414042842e-06
+  name "table(2)"
+  size 1 1.8 0.3
+}
+Armchair {
+  translation 2.97796 -1.01567 0
+  rotation 0 0 1 -0.785395307179586
+}
+Bathtube {
+  translation -6.68001 2.69 0
+  rotation 0 0 1 1.5708
+}
+BathroomSink {
+  translation -5.79 7.84 0.67
+  rotation 0 0 1 -1.5707953071795862
+  name "sink(1)"
+}
+Toilet {
+  translation -7.22 4.59 0
+  lidColor 0.45 0.7 0.81
+}
+Plate {
+  translation 6.62152000034526 0.9668959991678734 0.33996294302044
+  rotation 0.3971010210276401 0.1646230253683317 0.9028898264004214 0.000658770758807453
+  name "plate(2)"
+}
+Plate {
+  translation 6.119979999494136 0.8906449956488129 0.33997432301054487
+  rotation -0.9169220293477646 0.015666684673022586 0.3987587580080632 0.00044691387419088684
+}
+Plate {
+  translation 6.15 1.87 0.3399411400089951
+  rotation 0.9427752129277439 0.33305930668007533 -0.015697009996642846 4.975838673834e-14
+  name "plate(3)"
+}
+Plate {
+  translation 6.6 1.87 0.33994114000899517
+  rotation -0.4892327423491859 0.872012734270612 -0.015656151614817336 1.5901882390021262e-14
+  name "plate(4)"
+}
+Chair {
+  translation 7.31 1.92998 -0.25
+  rotation 0 0 1 3.14159
+  name "chair(3)"
+}
+Chair {
+  translation 5.24 1.88 -0.25
+  name "chair(2)"
+}
+Chair {
+  translation 7.3 0.99998 -0.25
+  rotation 0 0 1 3.14159
+  name "chair(1)"
+}
+Chair {
+  translation 5.25 0.98 -0.25
+}
+Table {
+  translation 6.32 1.43 0.04
+  name "table(1)"
+  size 1 1.8 0.3
+}
+Television {
+  translation 7.85 -6.55 1.1
+  rotation 0 0 1 3.14159
+  displayWidth 49
+  displayHeight 59
+}
+Sofa {
+  translation 2.81 -3.54 0
+}
+Table {
+  translation 7.3 -6.56 0
+  size 1 1.8 0.3
+}
+Cabinet {
+  hidden position_6_0 1.921207209213431e-05
+  hidden translation_7 -3.8232023460995415e-06 -3.6725511520785403e-11 0
+  hidden rotation_7 0 0 1 1.9212075853256932e-05
+  hidden position_10_0 -1.6333151957104764e-05
+  hidden translation_11 -2.762752653421435e-06 2.2562118839886125e-11 0
+  hidden rotation_11 0 0 -1 1.633314096509832e-05
+  hidden position_14_0 -1.879958099347021e-35
+  hidden position_22_0 -1.8799580994676818e-35
+  hidden position_30_0 -1.879958099284017e-35
+  hidden position_38_0 -3.912347385230647e-35
+  translation -6.8 1.58 0
+  rotation 0 0 1 -1.5707953071795862
+  name "cabinet(1)"
+}
+Bed {
+  translation -6.5 -4.7 -0.19
+  name "bed(1)"
+}
+Wall {
+  translation 0.88 -2.35 0
+  rotation 0 0 1 1.5708
+  name "bedroomOnewall"
+  size 0.2 2.15 2.4
+}
+Wall {
+  translation -1.51 -2.37 0
+  rotation 0 0 1 1.5708
+  name "bedroomOnewall(1)"
+  size 0.2 0.7 2.4
+}
+Pioneer3dx {
+  hidden position_0_0 -1.1161773558754362e-06
+  hidden position_0_1 -0.08221135339552088
+  hidden position_0_2 -0.08221221631632068
+  hidden linearVelocity_0 -6.57793108928295e-16 5.7999341292409024e-15 4.729913010706166e-16
+  hidden angularVelocity_0 -1.5517183814213852e-15 -5.655550983722151e-15 3.2061212530340396e-14
+  hidden rotation_1 0.5773498395727483 -0.5773504839979253 -0.5773504839979638 2.0943956444254166
+  hidden position_1_0 0.2896044953746134
+  hidden linearVelocity_1 -2.9883471171110424e-16 5.599278464292287e-15 3.5224133489173402e-15
+  hidden angularVelocity_1 -7.287696090622043e-14 -2.1352102139702327e-14 -1.2316503878363553e-12
+  hidden rotation_2 1 0 0 0.2896044953746128
+  hidden linearVelocity_2 -2.921163105178762e-16 -6.451957981097888e-15 -1.3510053900284732e-15
+  hidden angularVelocity_2 -1.9918736848853353e-14 6.830610224606983e-15 -1.2223311526321909e-12
+  hidden rotation_4 0.5925333242508538 -0.5925333270184022 -0.5457183486238443 2.142492525085586
+  hidden linearVelocity_4 5.0499464879929e-15 3.883212057060414e-15 3.287210376045459e-16
+  hidden angularVelocity_4 -5.08227458333411e-16 -5.20199521952263e-15 3.175832203403221e-14
+  hidden rotation_9 0.592533477039084 -0.5925334798066614 -0.5457180168330366 2.1424930363949843
+  hidden linearVelocity_9 -5.7398775142139776e-15 3.81694040778974e-15 -2.4732936292622917e-20
+  hidden angularVelocity_9 2.478540750357223e-16 -7.068481158310549e-15 3.0774847995601125e-14
+  translation -0.0920979299118544 -0.00011893896987110489 0.10481477876304462
+  rotation 0.01731096221571637 6.691953278458881e-06 0.9998501540442867 -3.1408181877576173
+  name "social_robot"
+  controller "social_robot"
+  supervisor TRUE
+  extensionSlot [
+    InertialUnit {
+      name "imu"
+    }
+    Lidar {
+      translation 0 0 0.175
+      fieldOfView 3.14
+      maxRange 20
+    }
+  ]
+}
+Worktop {
+  translation 7.53 5.54 0.28
+  name "worktop(11)"
+  size 0.7 5 0.5
+}
+Worktop {
+  translation 6.02 7.58 0.28
+  rotation 0 0 1 -1.5707953071795862
+  name "worktop(1)"
+  size 0.7 4 0.5
+}
+Sink {
+  translation 5.07 7.63 0.58
+  rotation 2.653589999981315e-06 -2.653589999981315e-06 0.9999999999929585 -1.5707953071795862
+}
+HotPlate {
+  translation 7.62 5.73 0.54
+  rotation 0 0 1 3.14159
+}
+Bed {
+  translation 1.07 -3.53 -0.19
+  rotation 0 0 1 -1.5707953071795862
+}
+Fridge {
+  hidden position_0_0 -0.00013180308546431767
+  hidden position_0_1 0.000131803105202067
+  hidden rotation_1 0 0 -1 0.00013180308469697136
+  hidden rotation_2 0 0 1 0.00013180310491300092
+  translation 3.65 7.53 0
+  rotation 0 0 1 -1.5707953071795862
+}
+Cabinet {
+  hidden position_6_0 1.920456720410138e-05
+  hidden translation_7 -3.821708873381262e-06 -3.6696867766750074e-11 0
+  hidden rotation_7 0 0 1 1.92045619737835e-05
+  hidden position_10_0 -1.632432357681103e-05
+  hidden translation_11 -2.761259332894948e-06 2.2537804955646834e-11 0
+  hidden rotation_11 0 0 -0.9999999999999999 1.632432920452742e-05
+  translation -2.07 -7.12 0
+  innerThickness 0.01
+  outerThickness 0.3
+}
+Wall {
+  translation -4.96 1.86998 0
+  rotation 0 0 1 1.5708
+  name "leftSepwall"
+  size 0.2 6 2.4
+}
+Wall {
+  translation 4.96 2.99998 0
+  rotation 0 0 1 1.5708
+  name "rightSepwall"
+  size 0.2 6 2.4
+}
+Wall {
+  translation 0 -8 0
+  rotation 0 0 1 1.5707996938995747
+  name "BottomWall"
+  size 0.2 16.2 2.4
+}
+FruitBowl {
+  translation 4.420000000518109 -3.5500000005181125 0.29980380002978896
+  rotation -0.008627020409204286 0.025857596770324398 0.9996284105647071 7.00787160887523e-16
+}
+Wall {
+  translation 0 8 0
+  rotation 0 0 1 1.5707996938995747
+  name "TopWall"
+  size 0.2 16.2 2.4
+}
+Wall {
+  translation 2 2.8 0
+  name "corridorRight"
+  size 0.2 2.75 2.4
+}
+Wall {
+  translation 2 -3.75 0
+  name "corridorRight(1)"
+  size 0.2 8.5 2.4
+}
+Wall {
+  translation -8 0 0
+  name "OuterLeft"
+  size 0.2 16 2.4
+}
+Wall {
+  translation 8 0 0
+  name "OuterRight"
+  size 0.2 16 2.4
+}
+Wall {
+  translation -2 7.04 0
+  name "corridorLeft"
+  size 0.2 1.9 2.4
+}
+Wall {
+  translation 2.61 7.79 0
+  rotation 0 0 1 1.5708
+  name "kitchenWall_1(1)"
+  size 0.2 1.4 2.4
+}
+Wall {
+  translation -2.65 7.79 0
+  rotation 0 0 1 1.5708
+  name "kitchenWall_1(2)"
+  size 0.2 1.4 2.4
+}
+Wall {
+  translation 3.2 8.31 0
+  name "kitchenWall_1"
+}
+Wall {
+  translation -3.25 8.25 0
+  name "kitchenWall_1(3)"
+}
